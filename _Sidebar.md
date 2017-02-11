@@ -1,7 +1,13 @@
-1. Hello Bash
+I. Hello Bash
 
-    * No more Mr. Nice Guy
-    * This is it
+  1. Echo
 
-2. More Commands
-3. Structured Commands
+    * Echo
+    * Printf
+
+  2. Linux commands
+  3. Yay
+
+II. More Commands
+
+III. Structured Commands
