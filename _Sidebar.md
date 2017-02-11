@@ -2,7 +2,7 @@ I. Hello Bash
 
   1. Echo
 
-    * Echo
+    * Echo - This is a very long text that should be wrapped around.
     * Printf
 
   2. Linux commands
