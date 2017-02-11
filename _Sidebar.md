@@ -1,6 +1,6 @@
-#### I. Hello Bash - This is another very long text that also be wrapped around.
+I. Hello Bash - This is another very long text that also be wrapped around.
 
-  1. Echo
+  1. Echo - This is another very long text that also be wrapped around.
 
     * Echo - This is a very long text that should be wrapped around.
     * Printf
